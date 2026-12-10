@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["SF9L32EJSC.com.brandon-sachs.swoop"],
+        "components": [{ "/": "/swoopapp/*" }]
+      }
+    ]
+  }
+}
